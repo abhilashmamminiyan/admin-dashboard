@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+📊 Admin Dashboard (Next.js + Material UI)
 
-## Getting Started
+An admin dashboard built using Next.js and Material UI, designed to manage products and categories efficiently. The app uses data from fakeapi.platzi.com and includes secure login plus full CRUD operations.
 
-First, run the development server:
+🚀 Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+🔐 Admin Login
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+📦 Product Management (Add, Edit, Delete, View)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+🗂️ Category Management (Add, Edit, Delete, View)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+🎨 Material UI for a clean, responsive interface
 
-## Learn More
+🌐 API Integration with fakeapi.platzi.com
 
-To learn more about Next.js, take a look at the following resources:
+🛠️ Tech Stack
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Next.js
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Material UI
 
-## Deploy on Vercel
+REST API (fakeapi.platzi.com)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Axios / Fetch
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+📁 Project Purpose
+
+This project demonstrates an admin workflow with real API integrations, CRUD operations, and a modern UI—ideal for learning or showcasing dashboard development skills.
